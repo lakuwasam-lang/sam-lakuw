@@ -1,0 +1,7 @@
+{
+  "name": "ReFit",
+  "description": "Sustainable digital fashion catalogue for community-driven clothing circulation. Powered by Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
